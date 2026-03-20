@@ -1,0 +1,30 @@
+﻿@model _8bits.Models.Profile
+
+<h1>Update Personal Information</h1>
+
+<div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+<form method="post" asp-action="UpdateProfile">
+    <div class="form-group">
+        <label for="phoneNumberInput">First Name</label>
+        <input type="text" class="form-control" id="FirstNameInput" asp-for="FirstName" required />
+        <span asp-validation-for="FirstName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="phoneNumberInput">Last Name</label>
+        <input type="text" class="form-control" id="LastNameInput" asp-for="LastName" required  />
+        <span asp-validation-for="LastName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="emailInput">Email address</label>
+        <input type="email" class="form-control" id="emailInput" asp-for="Email" required />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="phoneNumberInput">Phone Number</label>
+        <input type="tel" class="form-control" id="phoneNumberInput" asp-for="PhoneNumber" />
+        <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update Profile</button>
+</form>

@@ -1,0 +1,42 @@
+﻿@model Payment
+
+@{
+    Layout = "~/Views/Shared/_ProfileLayout.cshtml";
+}
+
+<div class="card">
+    <div class="card-body">
+        <h3 class="card-title">Payment Information</h3>
+        <hr />
+
+        @if (Model != null)
+        {
+            <div class="mb-3 row">
+                <div class="col-sm-4 col-form-label">Full Name</div>
+                <div class="col-sm-8">@Model.FullName</div>
+            </div>
+            <div class="mb-3 row">
+                <div class="col-sm-4 col-form-label">Payment Address</div>
+                <div class="col-sm-8">@Model.PaymentAddress</div>
+            </div>
+            <div class="mb-3 row">
+                <div class="col-sm-4 col-form-label">Card Number</div>
+                <div class="col-sm-8">@Model.UnencryptedCardNumber</div>
+            </div>
+            <div class="mb-3 row">
+                <div class="col-sm-4 col-form-label">Expiration Date</div>
+                <div class="col-sm-8">@Model.ExpirationMonth/@Model.ExpirationYear</div>
+            </div>
+            <div class="d-flex">
+                <a href="/Profile/UpdatePayment" class="btn btn-primary me-2">Edit Payment Method</a>
+            </div>
+        }
+        else
+        {
+            <p>No payment method has been added.</p>
+            <div class="d-flex">
+                <a href="/Profile/UpdatePayment" class="btn btn-primary me-2">Add Payment Method</a>
+            </div>
+        }
+    </div>
+</div>

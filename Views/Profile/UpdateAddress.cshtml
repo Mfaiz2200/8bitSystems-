@@ -1,0 +1,35 @@
+﻿@model _8bits.Models.Address
+
+<h1>Update Address Information</h1>
+
+<div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+<form method="post" asp-action="UpdateAddress">
+    <div class="form-group">
+        <label for="CountryInput">Country</label>
+        <input type="text" class="form-control" id="CountryInput" asp-for="Country" required />
+        <span asp-validation-for="Country" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="CountyInput">County</label>
+        <input type="text" class="form-control" id="CountyInput" asp-for="County" />
+        <span asp-validation-for="County" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="CityInput">City</label>
+        <input type="text" class="form-control" id="CityInput" asp-for="City" required />
+        <span asp-validation-for="City" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="StreetInput">Street</label>
+        <input type="text" class="form-control" id="StreetInput" asp-for="Street" required />
+        <span asp-validation-for="Street" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="PostCodeInput">Post Code</label>
+        <input type="text" class="form-control" id="PostCodeInput" asp-for="PostCode" required />
+        <span asp-validation-for="PostCode" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Save Address</button>  
+</form>
+<a href="@Url.Action("AddressInfo", "Profile")" class="btn btn-secondary">Cancel</a>

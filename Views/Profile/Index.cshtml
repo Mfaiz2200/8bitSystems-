@@ -1,0 +1,34 @@
+﻿@model ApplicationUser
+
+@{
+    Layout = "~/Views/Shared/_ProfileLayout.cshtml";
+}
+
+<div class="card">
+    <div class="card-body">
+        <h3 class="card-title">Personal Information</h3>
+        <hr />
+
+        <div class="mb-3 row">
+            <div class="col-sm-4 col-form-label">First Name</div>
+            <div class="col-sm-8">@Model.FirstName</div>
+        </div>
+
+        <div class="mb-3 row">
+            <div class="col-sm-4 col-form-label">Last Name</div>
+            <div class="col-sm-8">@Model.LastName</div>
+        </div>
+        <div class="mb-3 row">
+            <div class="col-sm-4 col-form-label">Email</div>
+            <div class="col-sm-8">@Model.Email</div>
+        </div>
+        <div class="mb-3 row">
+            <div class="col-sm-4 col-form-label">Phone</div>
+            <div class="col-sm-8">@Model.PhoneNumber</div>
+        </div>
+        <div class="d-flex">
+            <a href="/Profile/UpdateProfile" class="btn btn-primary me-2">Edit Profile</a>
+            <a href="/Profile/UpdatePassword" class="btn btn-warning">Edit Password</a>
+        </div>
+    </div>
+</div>

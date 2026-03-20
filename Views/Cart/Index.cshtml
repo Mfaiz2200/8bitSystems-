@@ -1,0 +1,44 @@
+﻿@model List<CartItemViewModel>
+
+<h2>Your Cart</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Brand</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>@item.Brand</td>
+                <td>£@item.Price</td>
+                <td>@item.Quantity</td>
+                <td>£@(item.Price * item.Quantity)</td>
+                <td>
+                    <form asp-action="DecreaseQuantity" asp-controller="Cart" method="post" class="d-inline">
+                        <input type="hidden" name="id" value="@item.CartId" />
+                        <button type="submit" class="btn btn-danger btn-sm">
+                            <i class="bi bi-dash"></i> Remove
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="text-end">
+    <h4>Total: @ViewBag.TotalPrice.ToString("C")</h4>
+</div>
+
+<form asp-action="PlaceOrder" asp-controller="Order" method="post">
+    <button type="submit" class="btn btn-primary mt-3">Place Order</button>
+</form>

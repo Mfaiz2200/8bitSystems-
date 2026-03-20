@@ -1,0 +1,43 @@
+﻿@model _8bits.Models.Payment
+
+<h1>Update Payment Information</h1>
+
+<div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+<form method="post" asp-action="UpdatePayment">
+    <div class="form-group">
+        <label for="FullNameInput">Full Name</label>
+        <input type="text" class="form-control" id="FullNameInput" asp-for="FullName" required />
+        <span asp-validation-for="FullName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="PaymentAddressInput">Payment Address</label>
+        <input type="text" class="form-control" id="PaymentAddressInput" asp-for="PaymentAddress" required />
+        <span asp-validation-for="PaymentAddress" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="UnencryptedCardNumberInput">Card Number</label>
+        <input type="text" class="form-control" id="UnencryptedCardNumberInput" asp-for="UnencryptedCardNumber" required />
+        <span asp-validation-for="UnencryptedCardNumber" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="UnencryptedCvcInput">CVC</label>
+        <input type="text" class="form-control" id="UnencryptedCvcInput" asp-for="UnencryptedCvc" required />
+        <span asp-validation-for="UnencryptedCvc" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="ExpirationMonthInput">Expiration Date</label>
+        <div class="input-group">
+            <input type="text" class="form-control" id="ExpirationMonthInput"
+                   asp-for="ExpirationMonth" maxlength="2" required placeholder="MM" />
+            <span class="input-group-addon">/</span>
+            <input type="text" class="form-control" asp-for="ExpirationYear" maxlength="2" required placeholder="YY" />
+        </div>
+        <span asp-validation-for="ExpirationMonth" class="text-danger"></span>
+        <span asp-validation-for="ExpirationYear" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Save Payment</button>
+</form>
+
+<a href="@Url.Action("PaymentInfo", "Profile")" class="btn btn-secondary">Cancel</a>
+

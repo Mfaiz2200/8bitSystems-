@@ -1,0 +1,47 @@
+﻿@model List<Order>
+
+<h2>Your Orders</h2>
+
+@if (!Model.Any())
+{
+    <p>You have not placed any orders yet.</p>
+}
+else
+{
+    <div>
+        @foreach (var order in Model)
+        {
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5>Order ID: @order.Id</h5>
+                    <p>Order Date: @order.OrderDate</p>
+                    <p>Total Price: £@order.TotalPrice</p>
+                </div>
+                <div class="card-body">
+                    <h6>Items in this Order:</h6>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in order.OrderItems)
+                            {
+                                <tr>
+                                    <td>@item.ProductName</td>
+                                    <td>£@item.Price.</td>
+                                    <td>@item.Quantity</td>
+                                    <td>£@(item.Price * item.Quantity)</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        }
+    </div>
+}

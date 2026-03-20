@@ -1,0 +1,1217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\services\\databaseinitialiser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:services\\databaseinitialiser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\services\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:services\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103200521_addcarttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103200521_addcarttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241030223150_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241030223150_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\store\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\store\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\shared\\_profilelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\shared\\_profilelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\updatepayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\updatepayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\addressinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\addressinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\updateprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\updateprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\paymentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\paymentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\updateaddress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\updateaddress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\profile\\updatepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\profile\\updatepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\logfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:logfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\wwwroot\\images\\icon2.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:wwwroot\\images\\icon2.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241024145309_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241024145309_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\home\\build_your_pc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\home\\build_your_pc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\_8bits.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:_8bits.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103223650_addorderitemtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103223650_addorderitemtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103222826_addordertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103222826_addordertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103015013_addpaymenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103015013_addpaymenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241102163309_addaddresstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241102163309_addaddresstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103223650_addorderitemtable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103223650_addorderitemtable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103222826_addordertable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103222826_addordertable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103200521_addcarttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103200521_addcarttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241103015013_addpaymenttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241103015013_addpaymenttable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241102163309_addaddresstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241102163309_addaddresstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241030223150_secondmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241030223150_secondmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\migrations\\20241024145309_firstmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:migrations\\20241024145309_firstmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|c:\\users\\mfaiz\\desktop\\git\\8bitsystems\\_8bits\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6034FE1-A949-4E20-8A2A-55E9A1E0DF2D}|_8bits.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Store\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Store\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Store\\Index.cshtml",
+              "RelativeToolTip": "Views\\Store\\Index.cshtml",
+              "ViewState": "AgIAADAAAADgF110vWIWwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:36:07.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-12T20:43:38.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20241030223150_SecondMigration.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241030223150_SecondMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241030223150_SecondMigration.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241030223150_SecondMigration.cs",
+              "RelativeToolTip": "Migrations\\20241030223150_SecondMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:42:20.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20241103200521_AddCartTable.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103200521_AddCartTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103200521_AddCartTable.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103200521_AddCartTable.cs",
+              "RelativeToolTip": "Migrations\\20241103200521_AddCartTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:07:01.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:16:32.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Productlist.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Productlist.cs",
+              "RelativeDocumentMoniker": "Models\\Productlist.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Productlist.cs",
+              "RelativeToolTip": "Models\\Productlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:42:46.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "Models\\Register.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Register.cs",
+              "RelativeToolTip": "Models\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:43:49.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Services\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Services\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Services\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Services\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:40:30.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseInitialiser.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Services\\DatabaseInitialiser.cs",
+              "RelativeDocumentMoniker": "Services\\DatabaseInitialiser.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Services\\DatabaseInitialiser.cs",
+              "RelativeToolTip": "Services\\DatabaseInitialiser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:40:28.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:02:14.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T17:39:52.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAmwKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T15:37:07.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoreController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\StoreController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StoreController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\StoreController.cs",
+              "RelativeToolTip": "Controllers\\StoreController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T15:31:40.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAswPcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T16:19:12.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:33:59.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:07:34.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdateProfile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\UpdateProfile.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdateProfile.cshtml",
+              "RelativeToolTip": "Views\\Profile\\UpdateProfile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T00:28:30.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-12T20:41:50.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAACUAAABg0UUXXXQwwEAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T21:13:40.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ProfileLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_ProfileLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ProfileLayout.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_ProfileLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ProfileLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:11:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdatePayment.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdatePayment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\UpdatePayment.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdatePayment.cshtml",
+              "RelativeToolTip": "Views\\Profile\\UpdatePayment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T18:03:50.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T00:27:17.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddressInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\AddressInfo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\AddressInfo.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\AddressInfo.cshtml",
+              "RelativeToolTip": "Views\\Profile\\AddressInfo.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAC4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T00:30:37.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwD0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T21:49:02.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T23:21:07.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T21:09:38.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:17:26.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PaymentInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\PaymentInfo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\PaymentInfo.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\PaymentInfo.cshtml",
+              "RelativeToolTip": "Views\\Profile\\PaymentInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T00:28:35.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateAddress.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdateAddress.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\UpdateAddress.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdateAddress.cshtml",
+              "RelativeToolTip": "Views\\Profile\\UpdateAddress.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T18:03:58.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdatePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdatePassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\UpdatePassword.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Profile\\UpdatePassword.cshtml",
+              "RelativeToolTip": "Views\\Profile\\UpdatePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T18:03:56.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T16:16:05.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T15:30:33.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-13T16:11:04.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Payment.cs",
+              "RelativeToolTip": "Models\\Payment.cs",
+              "ViewState": "AgIAAD8AAAAAd5EH6UgQwEwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:17:34.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Profile.cs",
+              "RelativeDocumentMoniker": "Models\\Profile.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Profile.cs",
+              "RelativeToolTip": "Models\\Profile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:20:25.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:43:01.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:12:45.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Logfile.txt",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Logfile.txt",
+              "RelativeDocumentMoniker": "Logfile.txt",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Logfile.txt",
+              "RelativeToolTip": "Logfile.txt",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-14T17:16:39.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\CartItemViewModel.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\CartItemViewModel.cs",
+              "RelativeToolTip": "Models\\CartItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:14:12.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T17:13:31.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-14T17:13:29.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Store.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Store.cs",
+              "RelativeDocumentMoniker": "Models\\Store.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Store.cs",
+              "RelativeToolTip": "Models\\Store.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:44:07.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Icon2.png",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\images\\Icon2.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\Icon2.png",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\images\\Icon2.png",
+              "RelativeToolTip": "wwwroot\\images\\Icon2.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-11-14T17:09:22.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20241024145309_FirstMigration.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241024145309_FirstMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241024145309_FirstMigration.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241024145309_FirstMigration.cs",
+              "RelativeToolTip": "Migrations\\20241024145309_FirstMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:49:47.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:52:14.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T18:00:26.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAPwAAAAAAAAAAAApwBIBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-11-14T01:32:08.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:07:36.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Build_Your_PC.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Home\\Build_Your_PC.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Build_Your_PC.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Home\\Build_Your_PC.cshtml",
+              "RelativeToolTip": "Views\\Home\\Build_Your_PC.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T18:00:03.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "Models\\Address.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Address.cs",
+              "RelativeToolTip": "Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:10:52.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_8bits.csproj",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\_8bits.csproj",
+              "RelativeDocumentMoniker": "_8bits.csproj",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\_8bits.csproj",
+              "RelativeToolTip": "_8bits.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-13T21:07:44.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:14:58.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:16:30.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ChangePassword.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "Models\\ChangePassword.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ChangePassword.cs",
+              "RelativeToolTip": "Models\\ChangePassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:14:41.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:11:19.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml",
+              "RelativeDocumentMoniker": "keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml",
+              "RelativeToolTip": "keys\\key-01ef20c3-73ba-47bb-b6aa-eab73b2c2313.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2024-11-13T18:09:04.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20241103223650_AddOrderItemTable.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103223650_AddOrderItemTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103223650_AddOrderItemTable.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103223650_AddOrderItemTable.cs",
+              "RelativeToolTip": "Migrations\\20241103223650_AddOrderItemTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:08:23.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Models\\Login.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Models\\Login.cs",
+              "RelativeToolTip": "Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T17:42:07.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20241103222826_AddOrderTable.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103222826_AddOrderTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103222826_AddOrderTable.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103222826_AddOrderTable.cs",
+              "RelativeToolTip": "Migrations\\20241103222826_AddOrderTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:07:31.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20241103015013_AddPaymentTable.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103015013_AddPaymentTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103015013_AddPaymentTable.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103015013_AddPaymentTable.cs",
+              "RelativeToolTip": "Migrations\\20241103015013_AddPaymentTable.cs",
+              "ViewState": "AgIAAAkAAADARRdddNEtwBoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:06:29.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20241102163309_AddAddressTable.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241102163309_AddAddressTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241102163309_AddAddressTable.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241102163309_AddAddressTable.cs",
+              "RelativeToolTip": "Migrations\\20241102163309_AddAddressTable.cs",
+              "ViewState": "AgIAAA4AAAAAAABTwF8iwB0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T18:05:56.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAALLrooosOwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:40:17.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T16:17:28.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-13T16:09:27.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "bootstrap-reboot.min.css.map",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAADfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-11-12T20:52:40.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "bootstrap-reboot.css.map",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACPEgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-11-12T20:52:38.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20241103223650_AddOrderItemTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103223650_AddOrderItemTable.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103223650_AddOrderItemTable.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103223650_AddOrderItemTable.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241103223650_AddOrderItemTable.Designer.cs",
+              "ViewState": "AgIAAI4BAAAAAAAAAADgv6gBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:51:52.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20241103222826_AddOrderTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103222826_AddOrderTable.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103222826_AddOrderTable.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103222826_AddOrderTable.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241103222826_AddOrderTable.Designer.cs",
+              "ViewState": "AgIAAI4BAAAAAAAAAADgv6gBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:51:29.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20241103200521_AddCartTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103200521_AddCartTable.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103200521_AddCartTable.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103200521_AddCartTable.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241103200521_AddCartTable.Designer.cs",
+              "ViewState": "AgIAAHcBAAAAAAAAAADgv5EBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:51:09.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20241103015013_AddPaymentTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103015013_AddPaymentTable.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241103015013_AddPaymentTable.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241103015013_AddPaymentTable.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241103015013_AddPaymentTable.Designer.cs",
+              "ViewState": "AgIAAHcBAAAAAAAAAADgv5EBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:50:49.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20241102163309_AddAddressTable.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241102163309_AddAddressTable.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241102163309_AddAddressTable.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241102163309_AddAddressTable.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241102163309_AddAddressTable.Designer.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAADgv0QBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:50:28.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20241030223150_SecondMigration.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241030223150_SecondMigration.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241030223150_SecondMigration.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241030223150_SecondMigration.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241030223150_SecondMigration.Designer.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAADgv0kBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:50:11.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20241024145309_FirstMigration.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241024145309_FirstMigration.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20241024145309_FirstMigration.Designer.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Migrations\\20241024145309_FirstMigration.Designer.cs",
+              "RelativeToolTip": "Migrations\\20241024145309_FirstMigration.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T20:40:40.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\git\\8BitSystems\\_8bits\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-12T20:40:11.504Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

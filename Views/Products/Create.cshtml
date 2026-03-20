@@ -1,0 +1,77 @@
+﻿@model Productlist
+@{
+    ViewData["Title"] = "Create Product";
+}
+
+<div class="container mt-5">
+    <h2>Create New Product</h2>
+
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label">Product Name</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Brand" class="form-label">Brand</label>
+            <select asp-for="Brand" class="form-select">
+                <option value="">Select Brand</option>
+                <option value="NVIDIA">NVIDIA</option>
+                <option value="AMD">AMD</option>
+                <option value="Intel">Intel</option>
+                <option value="CoolerMaster">CoolerMaster</option>
+                <option value="Be Quiet">Be Quiet</option>
+                <option value="Corsair">Corsair</option>
+                <option value="Crucial">Crucial</option>
+                <option value="Kingston">Kingston</option>
+                <option value="Samsung">Samsung</option>
+                <option value="WD">WD</option>
+                <option value="Sandisk">Sandisk</option>
+                <option value="Seagate">Seagate</option>
+                <option value="ASUS">ASUS</option>
+                <option value="MSI">MSI</option>
+                <option value="NZXT">NZXT</option>
+                <option value="Arctic">Arctic</option>
+                <option value="Generic">Generic</option>
+            </select>
+            <span asp-validation-for="Brand" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Category" class="form-label">Category</label>
+            <select asp-for="Category" class="form-select">
+                <option value="">Select Category</option>
+                <option value="GPU">GPU</option>
+                <option value="CPU">CPU</option>
+                <option value="CPU Cooler">CPU Cooler</option>
+                <option value="RAM">RAM</option>
+                <option value="SSD">SSD</option>
+                <option value="HDD">HDD</option>
+                <option value="Motherboard">Motherboard</option>
+                <option value="PSU">PSU</option>
+                <option value="Case">Case</option>
+                <option value="Fans">Fans</option>
+                <option value="Cables">Cables</option>
+            </select>
+            <span asp-validation-for="Category" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Price" class="form-label">Price</label>
+            <input asp-for="Price" class="form-control" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Stock" class="form-label">Stock</label>
+            <input asp-for="Stock" class="form-control" />
+            <span asp-validation-for="Stock" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="ImageFile" class="form-label">Upload Image</label>
+            <input asp-for="ImageFile" type="file" class="form-control" />
+            <span asp-validation-for="ImageFile" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-success">Create Product</button>
+            <a asp-action="Index" class="btn btn-danger">Cancel</a>
+        </div>
+    </form>
+</div>
